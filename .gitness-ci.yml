@@ -22,7 +22,7 @@ check:
     refs:
       - /^(master.*)$/
     changes:
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
       - api/*
       - ci/docker-deliver.sh
       - docker-compose-build-arm.yml
