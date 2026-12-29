@@ -13,7 +13,8 @@ check:
   tags:
     - mirror
 
-api_arm:
+# Disabled: there is no ARM runner any more. Remove the leading dot to enable the job again.
+.api_arm:
   stage: deliver
   script:
     - setsid ./ci/docker-deliver.sh "hue-monitoring" "3.2"
